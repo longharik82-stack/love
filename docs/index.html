@@ -7,33 +7,32 @@
 <title>Кирилл ❤️ Диана</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: -apple-system, Arial, sans-serif;
     color: #563d50;
     background: linear-gradient(180deg, #fff1f7, #f7f1ff, #edf6ff);
     text-align: center;
     overflow-x: hidden;
 }
 
-header {
-    padding: 45px 18px 20px;
-}
+header { padding: 40px 18px 20px; }
 
 h1 {
     color: #d65b91;
     font-size: 34px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
-.subtitle {
-    color: #92728c;
+.start-date {
+    color: #c17a9e;
     font-size: 15px;
+    margin-bottom: 12px;
 }
+
+.subtitle { color: #92728c; font-size: 15px; }
 
 section {
     width: 92%;
@@ -46,10 +45,7 @@ section {
     box-shadow: 0 8px 25px rgba(170,120,160,.12);
 }
 
-h2 {
-    color: #d65b91;
-    margin-top: 0;
-}
+h2 { color: #d65b91; margin-top: 0; }
 
 .counter {
     font-size: 19px;
@@ -59,13 +55,10 @@ h2 {
 
 .counter strong {
     color: #d65b91;
-    font-size: 28px;
+    font-size: 32px;
 }
 
-.message {
-    line-height: 1.8;
-    font-size: 16px;
-}
+.message { line-height: 1.8; font-size: 16px; }
 
 button {
     border: none;
@@ -79,11 +72,7 @@ button {
     box-shadow: 0 5px 15px rgba(215,123,180,.2);
 }
 
-button:active {
-    transform: scale(.96);
-}
-
-/* Зимний блок */
+button:active { transform: scale(.96); }
 
 .winter {
     position: relative;
@@ -99,10 +88,7 @@ button:active {
     margin-bottom: 18px;
 }
 
-.winter h2 {
-    color: #829fc5;
-    font-size: 25px;
-}
+.winter h2 { color: #829fc5; font-size: 25px; }
 
 .winter-text {
     line-height: 1.85;
@@ -115,25 +101,6 @@ button:active {
     font-weight: bold;
     margin-top: 20px;
 }
-
-.snowflake {
-    position: fixed;
-    top: -20px;
-    color: white;
-    pointer-events: none;
-    z-index: 20;
-    animation: snowFall linear forwards;
-    text-shadow: 0 0 5px #b8cce8;
-}
-
-@keyframes snowFall {
-    to {
-        transform: translateY(110vh) rotate(360deg);
-        opacity: .2;
-    }
-}
-
-/* Фотографии */
 
 .photos {
     display: grid;
@@ -155,9 +122,7 @@ button:active {
     transform-style: preserve-3d;
 }
 
-.flip-card.flipped .flip-inner {
-    transform: rotateY(180deg);
-}
+.flip-card.flipped .flip-inner { transform: rotateY(180deg); }
 
 .flip-front, .flip-back {
     position: absolute;
@@ -184,7 +149,7 @@ button:active {
     line-height: 1.5;
 }
 
-/* Сердечки */
+.hint { font-size: 13px; color: #a18aa0; }
 
 .floating-heart {
     position: fixed;
@@ -195,10 +160,7 @@ button:active {
 }
 
 @keyframes heartUp {
-    to {
-        transform: translateY(-110vh) rotate(25deg);
-        opacity: 0;
-    }
+    to { transform: translateY(-110vh) rotate(25deg); opacity: 0; }
 }
 
 #heartField {
@@ -230,6 +192,7 @@ button:active {
     border-radius: 15px 15px 35px 35px;
     background: rgba(255,255,255,.35);
     overflow: hidden;
+    touch-action: pan-y;
 }
 
 .jar:before {
@@ -241,6 +204,7 @@ button:active {
     height: 15px;
     background: #dba5c6;
     border-radius: 8px;
+    z-index: 2;
 }
 
 .jar-heart {
@@ -250,13 +214,6 @@ button:active {
     cursor: grab;
     touch-action: none;
 }
-
-.hint {
-    font-size: 13px;
-    color: #a18aa0;
-}
-
-/* Секрет */
 
 .secret-trigger {
     position: fixed;
@@ -282,9 +239,7 @@ button:active {
     padding: 18px;
 }
 
-.overlay.show {
-    display: flex;
-}
+.overlay.show { display: flex; }
 
 .modal {
     width: 100%;
@@ -297,13 +252,7 @@ button:active {
     box-shadow: 0 10px 40px rgba(0,0,0,.2);
 }
 
-.modal h2 {
-    color: #d65b91;
-}
-
-.modal p {
-    line-height: 1.7;
-}
+.modal p { line-height: 1.7; }
 
 #gameArea {
     height: 300px;
@@ -327,6 +276,20 @@ button:active {
     to { top: 320px; }
 }
 
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: white;
+    pointer-events: none;
+    z-index: 20;
+    animation: snowFall linear forwards;
+    text-shadow: 0 0 5px #b8cce8;
+}
+
+@keyframes snowFall {
+    to { transform: translateY(110vh) rotate(360deg); opacity: .2; }
+}
+
 footer {
     padding: 30px 15px 55px;
     color: #b08aa8;
@@ -334,13 +297,8 @@ footer {
 }
 
 @media (max-width: 380px) {
-    .flip-card {
-        height: 175px;
-    }
-
-    h1 {
-        font-size: 29px;
-    }
+    .flip-card { height: 175px; }
+    h1 { font-size: 29px; }
 }
 </style>
 </head>
@@ -349,6 +307,7 @@ footer {
 
 <header>
     <h1>Кирилл ❤️ Диана</h1>
+    <div class="start-date">27.09.2026 ❤️</div>
     <div class="subtitle">Наша маленькая история</div>
 </header>
 
@@ -364,7 +323,6 @@ footer {
 <section class="winter">
     <div class="winter-date">01 ДЕКАБРЯ 2026</div>
     <h2>Наша первая зима ❄️</h2>
-
     <div class="winter-text">
         Вот и наступила наша первая зима вместе. Впереди холодные дни,
         снег, морозные вечера и ещё столько моментов, которые нам
@@ -403,11 +361,10 @@ footer {
     <p class="hint">Нажми на фотографию ❤️</p>
 
     <div class="photos">
-
         <div class="flip-card" onclick="flip(this)">
             <div class="flip-inner">
                 <div class="flip-front">
-                    <img src="IMG_7563.jpeg" alt="Наше фото">
+                    <img src="IMG_8741.jpeg" alt="Наше фото">
                 </div>
                 <div class="flip-back">
                     Один из моментов, который хочется сохранить навсегда ❤️
@@ -447,7 +404,6 @@ footer {
                 </div>
             </div>
         </div>
-
     </div>
 </section>
 
@@ -469,7 +425,6 @@ footer {
 
 <section>
     <h2>Баночка любви 🫙</h2>
-    <p class="hint">Наклоняй телефон — сердечки будут двигаться</p>
     <div class="jar" id="jar"></div>
     <button onclick="shakeJar()">Встряхнуть 🫶</button>
 </section>
@@ -509,12 +464,10 @@ footer {
         <p>
             На самом деле тебе не нужно ловить сердечки,
             чтобы получить мою любовь. Она и так вся твоя.
-
             <br><br>
             Спасибо, что ты есть в моей жизни.
             Я хочу, чтобы впереди у нас было ещё много счастливых
             дней, зим и общих воспоминаний.
-
             <br><br>
             Люблю тебя. ❤️
         </p>
@@ -623,6 +576,7 @@ for (let i = 0; i < 65; i++) {
         if (!dragging) return;
 
         const rect = jar.getBoundingClientRect();
+
         let x = e.clientX - rect.left - 10;
         let y = e.clientY - rect.top - 10;
 
@@ -634,6 +588,10 @@ for (let i = 0; i < 65; i++) {
     });
 
     heart.addEventListener("pointerup", () => {
+        dragging = false;
+    });
+
+    heart.addEventListener("pointercancel", () => {
         dragging = false;
     });
 }
@@ -653,28 +611,13 @@ function shakeJar() {
     ], { duration: 500 });
 }
 
-/* Управление наклоном телефона */
-
-window.addEventListener("deviceorientation", (event) => {
-    if (event.gamma === null || event.beta === null) return;
-
-    jarHearts.forEach((heart, i) => {
-        const x = 5 + ((i * 17 + Math.abs(event.gamma) * 2) % 155);
-        const y = 20 + ((i * 23 + Math.abs(event.beta) * 2) % 190);
-
-        heart.style.left = x + "px";
-        heart.style.top = y + "px";
-    });
-});
-
-/* Секретная кнопка: 5 нажатий за 2 секунды */
+/* Секретная кнопка */
 
 let secretTaps = 0;
 let secretTimer;
 
 function secretClick() {
     secretTaps++;
-
     clearTimeout(secretTimer);
 
     secretTimer = setTimeout(() => {
@@ -726,13 +669,10 @@ function startGame() {
             document.getElementById("score").textContent = score;
             heart.remove();
 
-            if (score >= 10) {
-                finishGame();
-            }
+            if (score >= 10) finishGame();
         });
 
         area.appendChild(heart);
-
         setTimeout(() => heart.remove(), 4100);
     }, 650);
 }
@@ -773,7 +713,6 @@ function createSnowflake() {
 }
 
 setInterval(createSnowflake, 450);
-
 </script>
 
 </body>
